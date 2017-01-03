@@ -1,6 +1,6 @@
 ![FirePhish](http://i.imgur.com/Mov7KRg.png)
 
-# Setup Guide
+This article will give you an overview of the requirements to install FirePhish, as well as the links to the specific guides.
 
 ## System Requirements
 * Linux
