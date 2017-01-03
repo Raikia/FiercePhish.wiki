@@ -8,6 +8,7 @@ This is the preferred method of installing FirePhish + SMTP + IMAP services.
 * Ubuntu 16.10
 
 (Fresh installs are expected, but the installer should work on a used OS with no problems)
+
 _If you would like a different OS distribution supported, create a [Github issue](https://github.com/Raikia/FirePhish/issues)_
 
 
