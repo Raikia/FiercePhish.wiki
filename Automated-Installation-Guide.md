@@ -61,7 +61,7 @@ This method is just as easy as method #1, but the install will prompt you as it 
 
    ```./installer.sh```
 
-    The installer will prompt you for the same information as is described in [the configuration file for method #1](https://github.com/Raikia/FirePhish/wiki/Installation-Configuration-File).  See that wiki page for information on what to provide.
+The installer will prompt you for the same information as is described in [the configuration file for method #1](https://github.com/Raikia/FirePhish/wiki/Installation-Configuration-File).  See that wiki page for information on what to provide.
 
  5. Sit and wait.  The installation could take anywhere from 5-15 minutes depending on your server's download speed. *It will prompt you periodically, so make sure you pay attention. If you want to hit install and go afk, use method #1*
 
