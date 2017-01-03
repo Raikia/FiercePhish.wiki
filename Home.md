@@ -1,4 +1,4 @@
-# FirePhish Wiki
+![FirePhish Wiki](http://i.imgur.com/Mov7KRg.png)
 
 Welcome to the FirePhish documentation pages!
 
