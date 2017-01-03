@@ -1,6 +1,6 @@
 # General
 
-Home
+[Home](https://github.com/Raikia/FirePhish/wiki)
 
 Setup Guide
 
