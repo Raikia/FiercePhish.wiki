@@ -101,6 +101,7 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
     php artisan key:generate
     php artisan migrate
     php artisan fp:createuser
+    php artisan config:cache
     ```
    
     The last command will prompt you for a username, email, and password of a FirePhish user account.
