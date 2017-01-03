@@ -1,3 +1,5 @@
+![FirePhish](http://i.imgur.com/Mov7KRg.png)
+
 # Setup Guide
 
 ## System Requirements
