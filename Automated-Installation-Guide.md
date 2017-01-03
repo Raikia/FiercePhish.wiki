@@ -21,9 +21,11 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
 This method is probably the easiest way to install/configure everything. It is a fully unattended installation (aside from the beginning).
 
  1. You must run the installer as root:
+
    ```sudo su```
 
  2. Generate the configuration file:
+
    ```curl https://github.com/Raikia/FirePhish/blob/master/installer.sh | bash```
 
  3. This will create a configuration file located at "~/firephish.config".  You must edit this file before moving on!
@@ -44,15 +46,19 @@ This method is probably the easiest way to install/configure everything. It is a
 This method is just as easy as method #1, but the install will prompt you as it runs for the information it requires (as opposed to using a configuration file like method #1).
 
  1. You must run the installer as root:
+
    ```sudo su```
  
  2. Download the configuration file:
+
    ```wget https://github.com/Raikia/FirePhish/blob/master/installer.sh```
 
  3. Set the installer as executable:
+
    ```chmod +x installer.sh```
 
  4. Run the installer:
+
    ```./installer.sh```
 
     The installer will prompt you for the same information as is described in [the configuration file for method #1](https://github.com/Raikia/FirePhish/wiki/Installation-Configuration-File).  See that wiki page for information on what to provide.
