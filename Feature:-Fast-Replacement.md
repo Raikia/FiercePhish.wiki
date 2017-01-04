@@ -37,3 +37,6 @@ To import FirePhish data:
     * DB_PASSWORD
 
   All the rest of the configurations are overwritten, which, for example, the old [FirePhish Prefix](https://github.com/Raikia/FirePhish/wiki/Feature:--URL-Prefix) will be configured.  If the import page does not properly redirect you to the new URL (with the prefix), you may need to do it manually.  See the [Troubleshooting wiki page](https://github.com/Raikia/FirePhish/wiki/Troubleshooting#i-updated-the-prefix-in-the-web-interface-but-the-page-refreshed-and-it-i-got-a-404-error) for more assistance.
+
+
+**Data imports are only allowed on similar patch version numbers, not minor version changes or major version changes. For example: 1.0.0 can be imported to 1.0.5, but 1.0.0 cannot be imported to 1.5.0 or 2.0.0.**
