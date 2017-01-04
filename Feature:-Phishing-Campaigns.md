@@ -5,8 +5,11 @@ FirePhish allows you to create large phishing campaigns that send emails over wh
 ## Prerequisites
  
  To make a phishing campaign, you need three things:
+
      1. Target Users
+
      2. A Target List filled with Target Users
+
      3. An email template
 
 ## Make Targets
