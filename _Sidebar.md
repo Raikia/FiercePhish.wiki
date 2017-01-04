@@ -10,11 +10,18 @@
 * [DNS Configurations](https://github.com/Raikia/FirePhish/wiki/DNS-Configurations)
 * [Alternate Email Services](https://github.com/Raikia/FirePhish/wiki/Email-Configuration-Options)
 
-## Features
+## [Features](https://github.com/Raikia/FirePhish/wiki/Features-Overview)
 
-* Something
+* [URL Prefix](https://github.com/Raikia/FirePhish/wiki/Feature:--URL-Prefix)
+* [Phishing Campaigns](https://github.com/Raikia/FirePhish/wiki/Feature:-Phishing-Campaigns)
+* [Email Simple Sending](https://github.com/Raikia/FirePhish/wiki/Feature:-Email-Simple-Sending)
+* [Email Configuration Check](https://github.com/Raikia/FirePhish/wiki/Feature:-Email-Configuration-Check)
+* [Activity Logs](https://github.com/Raikia/FirePhish/wiki/Feature:-Activity-Logs)
+* [Fast Replacement](https://github.com/Raikia/FirePhish/wiki/Feature:-Fast-Replacement)
+* [User Management](https://github.com/Raikia/FirePhish/wiki/Feature:-User-Management)
 
-## Troubleshooting
+## [Troubleshooting](https://github.com/Raikia/FirePhish/wiki/Troubleshooting)
 
-* Email doesn't send
+* [General Troubleshooting](https://github.com/Raikia/FirePhish/wiki/Troubleshooting#general)
+* [Feature Troubleshooting](https://github.com/Raikia/FirePhish/wiki/Troubleshooting#features)
 
