@@ -25,3 +25,17 @@ Sometimes all you want to do is send one simple phishing email without the hassl
 ## Email Configuration Check - [Link to more information](https://github.com/Raikia/FirePhish/wiki/Feature:-Email-Configuration-Check)
 
 It can be a hassle to check if all DNS entries are properly configured to bypass spam filters.  Luckily, FirePhish has you covered with the configuration check.  It will parse A records, MX records, and SPF records to ensure they are properly configured for you to begin sending emails.
+
+
+## Activity Logs - [Link to more information](https://github.com/Raikia/FirePhish/wiki/Feature:-Activity-Logs)
+
+Keeping track of all activity is extremely important for penetration tests and especially phishing exercises. FirePhish has extensive logging throughout the application. You can track other users and see specifically what time emails were sent and when all actions were performed.
+
+
+## Fast Replacement - [Link to more information](https://github.com/Raikia/FirePhish/wiki/Feature:-Fast-Replacement)
+
+Sometimes you will want to kill a server that has been burned by a phishing campaign and stand up a new server.  The worst part about that is losing all the data associated with that first server!  FirePhish has an easy Import/Export feature which allows you to quickly export all the data from one FirePhish server and import it into the new FirePhish server.  It makes standing up new systems and tearing down old systems a breeze.  All information is transferred, including [Activity Logs](https://github.com/Raikia/FirePhish/wiki/Feature:-Activity-Logs)
+
+## User Management - [Link to more information](https://github.com/Raikia/FirePhish/wiki/Feature:-User-Management)
+
+FirePhish allows you to make new user accounts for all the people who are working on the phishing engagement with you.  You will be able to track each of their actions through the [Activity Logs](https://github.com/Raikia/FirePhish/wiki/Feature:-Activity-Logs). **All users have the same level of permissions. There is no user access control.**
