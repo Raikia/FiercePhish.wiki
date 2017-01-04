@@ -72,5 +72,5 @@ This method is just as easy as method #1, but the install will prompt you as it 
 
 ### Troubleshooting
 
-If you have errors with the installation script, you can safely rerun the script without messing anything up (even if you provide it different information). If you continue to have problems, set "VERBOSE=true" (for method #1) or run ```./installer.sh -v``` (for method #2) to see the full log of everything running.  If you still have problems, submit a bug report.
+If you have errors with the installation script, you can safely rerun the script without messing anything up (even if you provide it different information). If you continue to have problems, set "VERBOSE=true" (for method #1) or run ```./installer.sh -v``` (for method #2) to see the full log of everything running.  If you still have problems, [submit a bug report](https://github.com/Raikia/FirePhish/wiki/Reporting-Bugs).
 
