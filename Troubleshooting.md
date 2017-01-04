@@ -26,3 +26,16 @@ Sometimes this happens if the config files don't re-cache fast enough or if your
 If that doesn't work, investigate the .env file (by default at "/var/www/firephish/.env").  Look at "URI_PREFIX" variable and use that as the prefix in your web browser.  Lastly, change "URI_PREFIX" to "null" (```URI_PREFIX=null```) to get rid of the prefix and try again (if you update the ".env" file, make sure you then [read this](https://github.com/Raikia/FirePhish/wiki/Troubleshooting#i-updated-the-env-file-but-my-changes-dont-seem-to-have-worked)).
 
 To prevent this from happening in the future, make sure "APP_URL" (or "Application URL" under "Settings"-->"Configuration") is set properly (either the publicly facing IP address or the domain name).
+
+
+## User Management
+
+### I forgot my username and/or password.  What can I do?
+
+The easiest way to recover your instance if you forgot your username and/or password is just by making a new account.  You can do this via commandline:
+
+```
+php artisan fp:createuser
+```
+
+After you create a new account, either modify your old one with a new password or delete it (or ignore it).
