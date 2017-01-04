@@ -111,5 +111,5 @@ At this point, FirePhish is successfully installed but it is missing the backgro
 
 [To configure Supervisord to run the background jobs (required to send email), click here.](https://github.com/Raikia/FirePhish/wiki/Manual-Installation-Guide-(Supervisor))
 
-To configure FirePhish to be able to send email, click here.
+[To configure FirePhish to be able to send email, click here.](https://github.com/Raikia/FirePhish/wiki/Email-Configuration-Options)
 
