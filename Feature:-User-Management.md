@@ -11,3 +11,6 @@ FirePhish allows you to make new user accounts for all the people who are workin
  2. You can add a new user, edit a user (by clicking on them), or delete a user (*you cannot delete yourself*)
 
     ![User Management](http://i.imgur.com/CwHmhCu.png)
+
+
+If you forget your username and/or password, see the [Troubleshooting: User Management](https://github.com/Raikia/FirePhish/wiki/Troubleshooting#i-forgot-my-username-andor-password--what-can-i-do) wiki page
