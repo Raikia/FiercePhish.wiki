@@ -14,7 +14,7 @@ It can be a hassle to check if all DNS entries are properly configured to bypass
 
     VS
 
-   ![DNS settings](http://i.imgur.com/Bnofp5r.png)
+   ![DNS settings](http://i.imgur.com/GnvT7Bw.png)
 
 
 This allows you to easily see if your DNS is properly configured.  For more information on DNS settings, go to the [DNS Configurations wiki page](https://github.com/Raikia/FirePhish/wiki/DNS-Configurations)
