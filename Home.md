@@ -2,6 +2,8 @@
 
 Welcome to the FirePhish documentation pages!
 
+FirePhish is a full-fledged phishing framework to manage all phishing engagements.
+
 This wiki hopes to provide you with useful information about FirePhish. Please refer to the index on the side for detailed installation instructions, documentation about FirePhish internals, and troubleshooting tips!
 
 [![FirePhish Dashboard](http://i.imgur.com/v852BbM.png)](http://i.imgur.com/v852BbM.png)
