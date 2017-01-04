@@ -4,6 +4,7 @@
 * [Setup Guide](https://github.com/Raikia/FirePhish/wiki/Setup-Guide)
    * [Automated Installation Guide](https://github.com/Raikia/FirePhish/wiki/Automated-Installation-Guide)
    * [Manual Installation Guide](https://github.com/Raikia/FirePhish/wiki/Manual-Installation-Guide-(FirePhish))
+* [Upgrade Instructions](https://github.com/Raikia/FirePhish/wiki/Upgrade-Instructions)
 * [Reporting Bugs](https://github.com/Raikia/FirePhish/wiki/Reporting-Bugs)
 * [Feature Requests](https://github.com/Raikia/FirePhish/wiki/Feature-Requests)
 * [FAQ](https://github.com/Raikia/FirePhish/wiki/FAQ)
