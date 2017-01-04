@@ -139,7 +139,7 @@ The following variables need to be set:
 After you edit the ".env" file, you must run: ```php artisan config:cache```
 
 
-The last thing you need to do is set the proper DNS entries (you generated a DKIM entry in the above steps).  Click here to see the DNS instructions.
+The last thing you need to do is set the proper DNS entries (you generated a DKIM entry in the above steps).  [Click here to see the DNS instructions](https://github.com/Raikia/FirePhish/wiki/DNS-Configurations).
 
 
 
