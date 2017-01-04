@@ -2,8 +2,60 @@
 
 ## Upgrade Instructions
 
-As of right now, there are no upgrade instructions.  I foresee FirePhish being installed and deleted from servers many times so that it really doesn't need updating on an individual level (you'd just reinstall it completely).  On future releases, I may provide upgrade instructions, but we'll see.
+I foresee FirePhish being installed and deleted from servers many times so that it really doesn't need updating on an individual level (you'd just reinstall it completely).  Large upgrades may have instructions for updating, but in the meantime the following incremental patch update instructions should be sufficient.
 
+### Incremental patch updates
+
+FirePhish is under constant development and, as such, as constant updates you can pull down to fix bugs or add new features.  Below are some instructions to do that.  
+
+**Back up your data before doing this if it is vital data**
+
+ 1. Be root and move to FirePhish directory (by default: "/var/www/firephish")
+
+    ```
+    sudo su
+    cd /var/www/firephish/
+    ```
+
+ 2. Put FirePhish into maintenance mode:
+
+    ```
+    php artisan down
+    ```
+
+ 3. Update FirePhish git repo:
+
+    ```
+    git pull origin master
+    ```
+ 
+ 4. Update composer/bower packages (and install new ones if they exist)
+
+    ```
+    composer install
+    bower install --allow-root
+    ```
+
+ 5. Run database migration (if any)
+
+    ```
+    php artisan migrate
+    ```
+ 
+ 6. Take FirePhish out of maintenance mode
+
+    ```
+    php artisan up
+    ```
+
+ 7. Done!
+
+
+## Troubleshooting Upgrade
+
+If you are getting errors after upgrading, run (**warning: this will clear all data in FirePhish**) ```php artisan migrate:reset``` and then ```php artisan migrate```.  Because all the data is cleared, you will have to run ```php artisan fp:createuser``` again to create a new user.
+
+If you are still getting more errors, try completely uninstalling and reinstalling (generally "uninstalling" means killing the VPS running FirePhish, but you can also just delete "/var/www/firephish").  If you are still stuck, open a [GitHub Issue](https://github.com/Raikia/FirePhish/issues). 
 
 ## Data Import/Export
 
