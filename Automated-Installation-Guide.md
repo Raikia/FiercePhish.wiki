@@ -39,7 +39,7 @@ This method is probably the easiest way to install/configure everything. It is a
 
  5. Sit and wait.  The installation could take anywhere from 5-15 minutes depending on your server's download speed.
 
- 6. Once the installation completes, follow the instructions it prints out.  It will tell you what DNS entries to set.
+ 6. Once the installation completes, follow the instructions it prints out.  It will tell you what [DNS entries](https://github.com/Raikia/FirePhish/wiki/DNS-Configurations) to set.
 
 
 ### Installation Method #2 (local installation run)
@@ -66,7 +66,7 @@ This method is just as easy as method #1, but the install will prompt you as it 
 
  5. Sit and wait.  The installation could take anywhere from 5-15 minutes depending on your server's download speed. *It will prompt you periodically, so make sure you pay attention. If you want to hit install and go afk, use method #1*
 
- 6. Once the installation completes, follow the instructions it prints out.  It will tell you what DNS entries to set.
+ 6. Once the installation completes, follow the instructions it prints out.  It will tell you what [DNS entries](https://github.com/Raikia/FirePhish/wiki/DNS-Configurations) to set.
 
 
 
