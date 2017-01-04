@@ -1,0 +1,13 @@
+![FirePhish Wiki](http://i.imgur.com/Mov7KRg.png)
+
+FirePhish allows you to make new user accounts for all the people who are working on the phishing engagement with you.  You will be able to track each of their actions through the [Activity Logs](https://github.com/Raikia/FirePhish/wiki/Feature:-Activity-Logs). **All users have the same level of permissions. There is no user access control.**
+
+## Manage users
+
+ 1. Go to "Settings" --> "User Management"
+
+     ![User Management](http://i.imgur.com/VYXuHTG.png)
+
+ 2. You can add a new user, edit a user (by clicking on them), or delete a user (*you cannot delete yourself*)
+
+    ![User Management](http://i.imgur.com/CwHmhCu.png)
