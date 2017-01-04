@@ -39,6 +39,8 @@ This is a guide to install and configure Supervisor for FirePhish's background w
 
 ### Postfix/Dovecot Installation - [Link to Guide](https://github.com/Raikia/FirePhish/wiki/Manual-Installation-Guide-(SMTP-and-IMAP))
 
-This is a guide to install and configure Postfix and Dovecot for FirePhish usage. This is _not_ required, as you can use Mailgun to send emails as well.
+This is a guide to install and configure Postfix and Dovecot for FirePhish usage. This is _not_ required, as you can [use Mailgun to send emails as well.](https://github.com/Raikia/FirePhish/wiki/Email-Configuration-Options)
 
+### Alternate Email Options - [Link to Guide](https://github.com/Raikia/FirePhish/wiki/Email-Configuration-Options)
 
+FirePhish can use other systems aside from Postfix to send email.
