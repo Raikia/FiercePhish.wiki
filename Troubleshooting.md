@@ -6,7 +6,7 @@ This page contains troubleshooting information for all parts of FirePhish.  This
 
 ### I updated the ".env" file but my changes don't seem to have worked
 
-If you make changes to ".env", make sure you run "php artisan config:cache" afterwards.  This will solve a lot of problems you may have related to configurations.
+If you make changes to ".env", make sure you run ```php artisan config:cache``` afterwards.  This will solve a lot of problems you may have related to configurations.
 
 # Features
 
