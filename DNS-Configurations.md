@@ -1,4 +1,4 @@
-[FirePhish](http://i.imgur.com/Mov7KRg.png)
+![FirePhish](http://i.imgur.com/Mov7KRg.png)
 
 ### DNS Configurations to bypass spam filters
 
