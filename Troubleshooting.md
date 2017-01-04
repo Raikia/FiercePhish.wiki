@@ -27,7 +27,7 @@ If that doesn't work, investigate the .env file (by default at "/var/www/firephi
 
 To prevent this from happening in the future, make sure "APP_URL" (or "Application URL" under "Settings"-->"Configuration") is set properly (either the publicly facing IP address or the domain name).
 
-(This should be fixed as of Issue #11 being resolved. If it still persists, open a new Issue)
+(This should be fixed as of [Issue #11](https://github.com/Raikia/FirePhish/issues/11) being resolved. If it still persists, open a new Issue)
 
 
 ## User Management
