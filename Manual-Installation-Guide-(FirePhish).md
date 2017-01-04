@@ -109,7 +109,7 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
 
 At this point, FirePhish is successfully installed but it is missing the background worker to process background jobs, and is also missing the proper settings and configurations to actually send emails.
 
-To configure Supervisord to run the background jobs (required to send email), click here.
+[To configure Supervisord to run the background jobs (required to send email), click here.](https://github.com/Raikia/FirePhish/wiki/Manual-Installation-Guide-(Supervisor))
 
 To configure FirePhish to be able to send email, click here.
 
