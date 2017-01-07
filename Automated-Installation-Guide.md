@@ -1,6 +1,6 @@
-![FirePhish](http://i.imgur.com/Mov7KRg.png)
+![FiercePhish](http://i.imgur.com/5WyejWU.png)
 
-This is the preferred method of installing FirePhish + SMTP + IMAP services.
+This is the preferred method of installing FiercePhish + SMTP + IMAP services.
 
 ### Supported Operating Systems
 * Ubuntu 14.04
@@ -9,7 +9,7 @@ This is the preferred method of installing FirePhish + SMTP + IMAP services.
 
 (Fresh installs are expected, but the installer should work on a used OS with no problems)
 
-_If you would like a different OS distribution supported, create a [Github issue](https://github.com/Raikia/FirePhish/issues)_
+_If you would like a different OS distribution supported, create a [Github issue](https://github.com/Raikia/FiercePhish/issues)_
 
 
 ### Recommended Prerequisites
@@ -27,19 +27,19 @@ This method is probably the easiest way to install/configure everything. It is a
 
  2. Generate the configuration file:
 
-   ```curl https://raw.githubusercontent.com/Raikia/FirePhish/master/installer.sh | bash```
+   ```curl https://raw.githubusercontent.com/Raikia/FiercePhish/master/installer.sh | bash```
 
- 3. This will create a configuration file located at "~/firephish.config".  You must edit this file before moving on!
+ 3. This will create a configuration file located at "~/FiercePhish.config".  You must edit this file before moving on!
 
-   [Click here for a detailed description of the configuration variables](https://github.com/Raikia/FirePhish/wiki/Installation-Configuration-File)
+   [Click here for a detailed description of the configuration variables](https://github.com/Raikia/FiercePhish/wiki/Installation-Configuration-File)
 
  4. Once "CONFIGURED=true" is set in the configuration file, re-run the install script:
 
-   ```curl https://raw.githubusercontent.com/Raikia/FirePhish/master/installer.sh | bash```
+   ```curl https://raw.githubusercontent.com/Raikia/FiercePhish/master/installer.sh | bash```
 
  5. Sit and wait.  The installation could take anywhere from 5-15 minutes depending on your server's download speed.
 
- 6. Once the installation completes, follow the instructions it prints out.  It will tell you what [DNS entries](https://github.com/Raikia/FirePhish/wiki/DNS-Configurations) to set.
+ 6. Once the installation completes, follow the instructions it prints out.  It will tell you what [DNS entries](https://github.com/Raikia/FiercePhish/wiki/DNS-Configurations) to set.
 
 
 ### Installation Method #2 (local installation run)
@@ -52,7 +52,7 @@ This method is just as easy as method #1, but the install will prompt you as it 
  
  2. Download the configuration file:
 
-   ```wget https://raw.githubusercontent.com/Raikia/FirePhish/master/installer.sh```
+   ```wget https://raw.githubusercontent.com/Raikia/FiercePhish/master/installer.sh```
 
  3. Set the installer as executable:
 
@@ -62,15 +62,15 @@ This method is just as easy as method #1, but the install will prompt you as it 
 
    ``` ./installer.sh ```
 
-   The installer will prompt you for the same information as is described in [the configuration file for method #1](https://github.com/Raikia/FirePhish/wiki/Installation-Configuration-File).  See that wiki page for information on what to provide.
+   The installer will prompt you for the same information as is described in [the configuration file for method #1](https://github.com/Raikia/FiercePhish/wiki/Installation-Configuration-File).  See that wiki page for information on what to provide.
 
  5. Sit and wait.  The installation could take anywhere from 5-15 minutes depending on your server's download speed. *It will prompt you periodically, so make sure you pay attention. If you want to hit install and go afk, use method #1*
 
- 6. Once the installation completes, follow the instructions it prints out.  It will tell you what [DNS entries](https://github.com/Raikia/FirePhish/wiki/DNS-Configurations) to set.
+ 6. Once the installation completes, follow the instructions it prints out.  It will tell you what [DNS entries](https://github.com/Raikia/FiercePhish/wiki/DNS-Configurations) to set.
 
 
 
 ### Troubleshooting
 
-If you have errors with the installation script, you can safely rerun the script without messing anything up (even if you provide it different information). If you continue to have problems, set "VERBOSE=true" (for method #1) or run ```./installer.sh -v``` (for method #2) to see the full log of everything running.  If you still have problems, [submit a bug report](https://github.com/Raikia/FirePhish/wiki/Reporting-Bugs).
+If you have errors with the installation script, you can safely rerun the script without messing anything up (even if you provide it different information). If you continue to have problems, set "VERBOSE=true" (for method #1) or run ```./installer.sh -v``` (for method #2) to see the full log of everything running.  If you still have problems, [submit a bug report](https://github.com/Raikia/FiercePhish/wiki/Reporting-Bugs).
 
