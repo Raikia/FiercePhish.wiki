@@ -1,8 +1,8 @@
-![FirePhish](http://i.imgur.com/Mov7KRg.png)
+![FiercePhish](http://i.imgur.com/5WyejWU.png)
 
 ## Automated Installation Configuration File
 
-Using the Automated Installation Method #1 will create a "~/firephish.config" file.  The variables are described in detail below:
+Using the Automated Installation Method #1 will create a "~/FiercePhish.config" file.  The variables are described in detail below:
 
 ![Configure file prompt](http://i.imgur.com/9jKnMIf.png)
 
@@ -20,7 +20,7 @@ CONFIGURED=false
 
  * **SSL_ENABLE** (default:false)
 
-If set to "true", this will install and enable LetsEncrypt on your FirePhish instance so you access the website via HTTPS. **This is not yet implemented**
+If set to "true", this will install and enable LetsEncrypt on your FiercePhish instance so you access the website via HTTPS. **This is not yet implemented**
 
  * **MYSQL_ROOT_PASSWD** (default:root_passwd)
 
@@ -28,7 +28,7 @@ Set this to what you would like the root password to be. It is highly recommende
 
  * **WEBSITE_DOMAIN** (default:127.0.0.1)
 
-Set this to the domain name you have purchased. This is used for the Apache configuration steps and is how you will access the FirePhish web application.  If you have not purchased a domain, leave this as "127.0.0.1" (or the publicly facing IP address of the server).
+Set this to the domain name you have purchased. This is used for the Apache configuration steps and is how you will access the FiercePhish web application.  If you have not purchased a domain, leave this as "127.0.0.1" (or the publicly facing IP address of the server).
 
  * **EMAIL_DOMAIN** (default:localhost)
 
@@ -36,7 +36,7 @@ Set this to the domain name you have purchased (same as WEBSITE_DOMAIN). This is
 
  * **ADMIN_USERNAME** (default:admin)
 
-Set this to the username of the user you would like created in FirePhish (for initial access, you can create more users later)
+Set this to the username of the user you would like created in FiercePhish (for initial access, you can create more users later)
 
  * **ADMIN_EMAIL** (default:root@localhost)
 
@@ -49,4 +49,4 @@ This is the password for the ADMIN_USERNAME account that is created during the i
 
 ## Post-installation cleanup
 
-After the install script finishes, "~/firephish.config" will be automatically deleted.  If you plan to save this configuration file for quick use in the future, make sure you copy it to a different location before running the installation script.
+After the install script finishes, "~/FiercePhish.config" will be automatically deleted.  If you plan to save this configuration file for quick use in the future, make sure you copy it to a different location before running the installation script.
