@@ -1,6 +1,6 @@
-![FirePhish Wiki](http://i.imgur.com/Mov7KRg.png)
+![FiercePhish Wiki](http://i.imgur.com/5WyejWU.png)
 
-FirePhish allows you to create large phishing campaigns that send emails over whatever length of time you would like.  You simply give it an "Email Template", "Target User List", and sending schedule and it will take care of the rest.
+FiercePhish allows you to create large phishing campaigns that send emails over whatever length of time you would like.  You simply give it an "Email Template", "Target User List", and sending schedule and it will take care of the rest.
 
 ## Prerequisites
  
@@ -138,4 +138,4 @@ You can manage a campaign by coming to "Campaigns --> View all campaigns" and se
 
 
 
-If you have issues with this feature, see [Troubleshooting](https://github.com/Raikia/FirePhish/wiki/Troubleshooting)
+If you have issues with this feature, see [Troubleshooting](https://github.com/Raikia/FiercePhish/wiki/Troubleshooting)
