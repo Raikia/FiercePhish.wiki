@@ -1,6 +1,6 @@
-![FirePhish](http://i.imgur.com/Mov7KRg.png)
+![FiercePhish](http://i.imgur.com/5WyejWU.png)
 
-This article will give you an overview of the requirements to install FirePhish, as well as the links to the specific guides.
+This article will give you an overview of the requirements to install FiercePhish, as well as the links to the specific guides.
 
 ## System Requirements
 * Linux
@@ -13,7 +13,7 @@ This article will give you an overview of the requirements to install FirePhish,
 
 ## Installation Guides
 
-### Automated Installation - [Link to Guide](https://github.com/Raikia/FirePhish/wiki/Automated-Installation-Guide)
+### Automated Installation - [Link to Guide](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide)
 
 This is the recommended installation method. However, the installer only supports a couple Linux distributions.
 
@@ -24,23 +24,23 @@ This is the recommended installation method. However, the installer only support
 
 The automated installer can also install and configure Postfix (SMTP) and Dovecot (IMAP).
 
-_If you would like an additional operating system distribution supported, please [submit a Github Issue](https://github.com/Raikia/FirePhish/issues)_
+_If you would like an additional operating system distribution supported, please [submit a Github Issue](https://github.com/Raikia/FiercePhish/issues)_
 
 
-### Manual Installation - [Link to Guide](https://github.com/Raikia/FirePhish/wiki/Manual-Installation-Guide-(FirePhish))
+### Manual Installation - [Link to Guide](https://github.com/Raikia/FiercePhish/wiki/Manual-Installation-Guide-(FiercePhish))
 
-This is much more of a manual process to install FirePhish, but it can be useful for dealing with a non-Ubuntu system (or if you are going to help develop FirePhish).
-
-
-### Supervisor Installation - [Link to Guide](https://github.com/Raikia/FirePhish/wiki/Manual-Installation-Guide-(Supervisor))
-
-This is a guide to install and configure Supervisor for FirePhish's background workers.  It is extremely easy to configure and is basically required to make sure the background worker doesn't die.
+This is much more of a manual process to install FiercePhish, but it can be useful for dealing with a non-Ubuntu system (or if you are going to help develop FiercePhish).
 
 
-### Postfix/Dovecot Installation - [Link to Guide](https://github.com/Raikia/FirePhish/wiki/Manual-Installation-Guide-(SMTP-and-IMAP))
+### Supervisor Installation - [Link to Guide](https://github.com/Raikia/FiercePhish/wiki/Manual-Installation-Guide-(Supervisor))
 
-This is a guide to install and configure Postfix and Dovecot for FirePhish usage. This is _not_ required, as you can [use Mailgun to send emails as well.](https://github.com/Raikia/FirePhish/wiki/Email-Configuration-Options)
+This is a guide to install and configure Supervisor for FiercePhish's background workers.  It is extremely easy to configure and is basically required to make sure the background worker doesn't die.
 
-### Alternate Email Options - [Link to Guide](https://github.com/Raikia/FirePhish/wiki/Email-Configuration-Options)
 
-FirePhish can use other systems aside from Postfix to send email.
+### Postfix/Dovecot Installation - [Link to Guide](https://github.com/Raikia/FiercePhish/wiki/Manual-Installation-Guide-(SMTP-and-IMAP))
+
+This is a guide to install and configure Postfix and Dovecot for FiercePhish usage. This is _not_ required, as you can [use Mailgun to send emails as well.](https://github.com/Raikia/FiercePhish/wiki/Email-Configuration-Options)
+
+### Alternate Email Options - [Link to Guide](https://github.com/Raikia/FiercePhish/wiki/Email-Configuration-Options)
+
+FiercePhish can use other systems aside from Postfix to send email.
