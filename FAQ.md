@@ -1,4 +1,4 @@
-![FirePhish Wiki](http://i.imgur.com/Mov7KRg.png)
+![FiercePhish Wiki](http://i.imgur.com/5WyejWU.png)
 
 ### Frequently Asked Questions
 
