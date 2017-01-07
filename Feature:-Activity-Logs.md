@@ -1,6 +1,6 @@
-![FirePhish Wiki](http://i.imgur.com/Mov7KRg.png)
+![FiercePhish Wiki](http://i.imgur.com/5WyejWU.png)
 
-Keeping track of all activity is extremely important for penetration tests and especially phishing exercises. FirePhish has extensive logging throughout the application. You can track other users and see specifically what time emails were sent and when all actions were performed.
+Keeping track of all activity is extremely important for penetration tests and especially phishing exercises. FiercePhish has extensive logging throughout the application. You can track other users and see specifically what time emails were sent and when all actions were performed.
 
 ## General Activity Log
 
