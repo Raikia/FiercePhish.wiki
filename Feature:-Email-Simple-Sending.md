@@ -1,6 +1,6 @@
-![FirePhish Wiki](http://i.imgur.com/Mov7KRg.png)
+![FiercePhish Wiki](http://i.imgur.com/5WyejWU.png)
 
-Sometimes all you want to do is send one simple phishing email without the hassle of creating everything needed for a campaign.  FirePhish allows you to do this too!
+Sometimes all you want to do is send one simple phishing email without the hassle of creating everything needed for a campaign.  FiercePhish allows you to do this too!
 
 
 ## Email Simple Send
