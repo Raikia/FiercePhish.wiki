@@ -4,7 +4,7 @@ Welcome to the FiercePhish documentation pages!
 
 FiercePhish is a full-fledged phishing framework to manage all phishing engagements.
 
-**Note: As of 1/6/2017, FirePhish has been renamed FiercePhish**
+**Note: As of 1/6/2017, FirePhish has been renamed FiercePhish.  Screenshots may still show FirePhish logo**
 
 This wiki hopes to provide you with useful information about FiercePhish. Please refer to the index on the side for detailed installation instructions, documentation about FiercePhish internals, and troubleshooting tips!
 
