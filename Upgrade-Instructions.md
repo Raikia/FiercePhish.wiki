@@ -1,29 +1,29 @@
-![FirePhish Wiki](http://i.imgur.com/Mov7KRg.png)
+![FiercePhish Wiki](http://i.imgur.com/5WyejWU.png)
 
 ## Upgrade Instructions
 
-I foresee FirePhish being installed and deleted from servers many times so that it really doesn't need updating on an individual level (you'd just reinstall it completely).  Large upgrades may have instructions for updating, but in the meantime the following incremental patch update instructions should be sufficient.
+I foresee FiercePhish being installed and deleted from servers many times so that it really doesn't need updating on an individual level (you'd just reinstall it completely).  Large upgrades may have instructions for updating, but in the meantime the following incremental patch update instructions should be sufficient.
 
 ### Incremental patch updates
 
-FirePhish is under constant development and, as such, as constant updates you can pull down to fix bugs or add new features.  Below are some instructions to do that.  
+FiercePhish is under constant development and, as such, as constant updates you can pull down to fix bugs or add new features.  Below are some instructions to do that.  
 
 **Back up your data before doing this if it is vital data**
 
- 1. Be root and move to FirePhish directory (by default: "/var/www/firephish")
+ 1. Be root and move to FiercePhish directory (by default: "/var/www/FiercePhish")
 
     ```
     sudo su
-    cd /var/www/firephish/
+    cd /var/www/FiercePhish/
     ```
 
- 2. Put FirePhish into maintenance mode:
+ 2. Put FiercePhish into maintenance mode:
 
     ```
     php artisan down
     ```
 
- 3. Update FirePhish git repo:
+ 3. Update FiercePhish git repo:
 
     ```
     git pull origin master
@@ -42,7 +42,7 @@ FirePhish is under constant development and, as such, as constant updates you ca
     php artisan migrate
     ```
  
- 6. Take FirePhish out of maintenance mode
+ 6. Take FiercePhish out of maintenance mode
 
     ```
     php artisan up
@@ -53,10 +53,10 @@ FirePhish is under constant development and, as such, as constant updates you ca
 
 ## Troubleshooting Upgrade
 
-If you are getting errors after upgrading, run (**warning: this will clear all data in FirePhish**) ```php artisan migrate:reset``` and then ```php artisan migrate```.  Because all the data is cleared, you will have to run ```php artisan fp:createuser``` again to create a new user.
+If you are getting errors after upgrading, run (**warning: this will clear all data in FiercePhish**) ```php artisan migrate:reset``` and then ```php artisan migrate```.  Because all the data is cleared, you will have to run ```php artisan fp:createuser``` again to create a new user.
 
-If you are still getting more errors, try completely uninstalling and reinstalling (generally "uninstalling" means killing the VPS running FirePhish, but you can also just delete "/var/www/firephish").  If you are still stuck, open a [GitHub Issue](https://github.com/Raikia/FirePhish/issues). 
+If you are still getting more errors, try completely uninstalling and reinstalling (generally "uninstalling" means killing the VPS running FiercePhish, but you can also just delete "/var/www/FiercePhish").  If you are still stuck, open a [GitHub Issue](https://github.com/Raikia/FiercePhish/issues). 
 
 ## Data Import/Export
 
-You are able to migrate data from one FirePhish instance to an updated FirePhish instance via the [Fast Replacement Feature](https://github.com/Raikia/FirePhish/wiki/Feature:-Fast-Replacement).  However data imports are only allowed on patch version numbers, not minor version changes or major version changes.  For example: 1.0.0 can be imported to 1.0.5, but 1.0.0 cannot be imported to 1.5.0 or 2.0.0.
+You are able to migrate data from one FiercePhish instance to an updated FiercePhish instance via the [Fast Replacement Feature](https://github.com/Raikia/FiercePhish/wiki/Feature:-Fast-Replacement).  However data imports are only allowed on patch version numbers, not minor version changes or major version changes.  For example: 1.0.0 can be imported to 1.0.5, but 1.0.0 cannot be imported to 1.5.0 or 2.0.0.
