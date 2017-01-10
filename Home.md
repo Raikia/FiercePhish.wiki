@@ -18,7 +18,7 @@ This project is my own and is not a representation of my employer's views. It is
 
 ### Contact Information
 
-Chris King - [@raikiasec](https://twitter.com/raikiasec)
+Chris King - [@raikiasec](https://twitter.com/raikiasec) - raikiasec@gmail.com
 
 ### Want to contribute?
 
