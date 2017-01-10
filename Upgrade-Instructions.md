@@ -10,11 +10,11 @@ FiercePhish is under constant development and, as such, as constant updates you 
 
 **Back up your data before doing this if it is vital data**
 
- 1. Be root and move to FiercePhish directory (by default: "/var/www/FiercePhish")
+ 1. Be root and move to FiercePhish directory (by default: "/var/www/fiercephish")
 
     ```
     sudo su
-    cd /var/www/FiercePhish/
+    cd /var/www/fiercephish/
     ```
 
  2. Put FiercePhish into maintenance mode:
@@ -55,7 +55,7 @@ FiercePhish is under constant development and, as such, as constant updates you 
 
 If you are getting errors after upgrading, run (**warning: this will clear all data in FiercePhish**) ```php artisan migrate:reset``` and then ```php artisan migrate```.  Because all the data is cleared, you will have to run ```php artisan fp:createuser``` again to create a new user.
 
-If you are still getting more errors, try completely uninstalling and reinstalling (generally "uninstalling" means killing the VPS running FiercePhish, but you can also just delete "/var/www/FiercePhish").  If you are still stuck, open a [GitHub Issue](https://github.com/Raikia/FiercePhish/issues). 
+If you are still getting more errors, try completely uninstalling and reinstalling (generally "uninstalling" means killing the VPS running FiercePhish, but you can also just delete "/var/www/fiercephish").  If you are still stuck, open a [GitHub Issue](https://github.com/Raikia/FiercePhish/issues). 
 
 ## Data Import/Export
 
