@@ -11,7 +11,7 @@ The most common way to send email with FiercePhish is by installing and configur
 
 ### Remote SMTP Server
 
-Another way to send email with FiercePhish is by using a remote SMTP server.  You can configure FiercePhish to use a remote server either via the web front-end (in "Settings" --> "Configurations"), or by editing the configuration file (by default found in "/var/www/FiercePhish/.env").  Simply supply the Host, Port, Username, Password, and Encryption and it will work with that SMTP server.
+Another way to send email with FiercePhish is by using a remote SMTP server.  You can configure FiercePhish to use a remote server either via the web front-end (in "Settings" --> "Configurations"), or by editing the configuration file (by default found in "/var/www/fiercephish/.env").  Simply supply the Host, Port, Username, Password, and Encryption and it will work with that SMTP server.
 
 
 ### Mailgun
