@@ -123,7 +123,7 @@ This manual installation instructions assume you are running Ubuntu 16.04. You w
 
 ### Post Installation Configuration
 
-Now that you have install the SMTP server and IMAP server, you need to configure FiercePhish to use it. You can either do this through the web interface (under "Settings" --> "Configurations"), or via the configuration file (found by default in "/var/www/FiercePhish/.env").
+Now that you have install the SMTP server and IMAP server, you need to configure FiercePhish to use it. You can either do this through the web interface (under "Settings" --> "Configurations"), or via the configuration file (found by default in "/var/www/fiercephish/.env").
 
 The following variables need to be set:
 
