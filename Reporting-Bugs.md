@@ -4,8 +4,9 @@ Occasionally something breaks that I can't foresee.  That's why you're here!  Fo
 
 ## Log files to include
 
-* Laravel.log, by default stored in ```/var/www/FiercePhish/storage/logs/laravel.log```
+* Laravel.log, by default stored in ```/var/www/fiercephish/storage/logs/laravel.log```
 * Apache log, by default stored in ```/var/log/apache2/error.log```
+* Postfix log, by default stored in ```/var/log/mail.log```
 
 ## Installation log
 
@@ -24,7 +25,7 @@ Once you have verbose enabled, redirect the output to a file (and give me the lo
 
 ## Screenshots and debug mode
 
-Screenshots of the bug are hugely helpful, as are reproduction steps.  You can even set "DEBUG" mode on, both via the web interface ("Settings" --> "Configurations" --> "Application Debugging"), or via the configuration file (by default located in "/var/www/FiercePhish/.env") (set "DEBUG=true").
+Screenshots of the bug are hugely helpful, as are reproduction steps.  You can even set "DEBUG" mode on, both via the web interface ("Settings" --> "Configurations" --> "Application Debugging"), or via the configuration file (by default located in "/var/www/fiercephish/.env") (set "DEBUG=true").
 
 
 ## Give as much information as possible!
