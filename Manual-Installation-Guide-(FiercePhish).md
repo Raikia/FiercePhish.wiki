@@ -24,22 +24,22 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
 
     _Note: Older versions of Ubuntu use different packages than the above. Basically change "php" to "php5" in the command (and drop "php-mbstring") and everything will install fine._
 
- 2. Download FiercePhish to "/var/www/FiercePhish":
+ 2. Download FiercePhish to "/var/www/fiercephish":
 
     ```bash
-    git clone https://github.com/Raikia/FiercePhish.git /var/www/FiercePhish
-    chown -R www-data:www-data /var/www/FiercePhish
+    git clone https://github.com/Raikia/FiercePhish.git /var/www/fiercephish
+    chown -R www-data:www-data /var/www/fiercephish
     ```
 
  3. Configure Apache:
 
-    Create "/etc/apache2/sites-available/FiercePhish.conf" with the following information:
+    Create "/etc/apache2/sites-available/fiercephish.conf" with the following information:
     ```bash
     <VirtualHost *:80>
        ServerName 127.0.0.1
        ServerAdmin webmaster@localhost
-       DocumentRoot /var/www/FiercePhish/public
-       <Directory /var/www/FiercePhish>
+       DocumentRoot /var/www/fiercephish/public
+       <Directory /var/www/fiercephish>
            Options FollowSymLinks
            AllowOverride All
            Require all granted
@@ -56,14 +56,14 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
     ```bash
     a2enmod rewrite
     a2dissite 000-default
-    a2ensite FiercePhish
+    a2ensite fiercephish
     service apache2 restart
     ```
 
  5. Install FiercePhish dependencies:
 
     ```bash
-    cd /var/www/FiercePhish/
+    cd /var/www/fiercephish/
     composer install
     bower install --allow-root
     ```
@@ -71,21 +71,21 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
  6. Add a new database, and new database user (change "PASSWORD_HERE" with a different password):
 
     ```bash
-    mysql -u root -p -e 'create database FiercePhish'
-    mysql -u root -p -e "create user FiercePhish@localhost identified by 'PASSWORD_HERE'"
-    mysql -u root -p -e 'grant all privileges on FiercePhish.* to FiercePhish@localhost'
+    mysql -u root -p -e 'create database fiercephish'
+    mysql -u root -p -e "create user fiercephish@localhost identified by 'PASSWORD_HERE'"
+    mysql -u root -p -e 'grant all privileges on fiercephish.* to fiercephish@localhost'
     mysql -u root -p -e 'flush privileges'
     ```
 
  7. Configure FiercePhish:
 
    ```bash
-   cd /var/www/FiercePhish/
+   cd /var/www/fiercephish/
    cp .env.example .env
-   chown -R www-data:www-data /var/www/FiercePhish/
+   chown -R www-data:www-data /var/www/fiercephish/
    ```
 
-   Edit "/var/www/FiercePhish/.env" using your favorite text editor (vim/emacs/nano/etc)
+   Edit "/var/www/fiercephish/.env" using your favorite text editor (vim/emacs/nano/etc)
    
    Make sure you set the following variables before continuing:
      * APP_URL
@@ -97,7 +97,7 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
  8. Finalize the FiercePhish install:
 
     ```bash
-    cd /var/www/FiercePhish/
+    cd /var/www/fiercephish/
     php artisan key:generate
     php artisan migrate
     php artisan fp:createuser
