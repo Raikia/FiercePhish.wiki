@@ -8,6 +8,10 @@ This page contains troubleshooting information for all parts of FiercePhish.  Th
 
 If you make changes to ".env", make sure you run ```php artisan config:cache``` afterwards.  This will solve a lot of problems you may have related to configurations.
 
+### I get a "Whoops" error when I try to login to FiercePhish
+
+If you look at ```./storage/logs/laravel.log```, you'll probably see "TokenMismatchException".  Apparently there can be an issue if you are accessing the FiercePhish instance via an internal network.  I recommend you try clearing your cookies and try again. If that doesn't work, try opening up the web port to the external Internet and try logging in like that (you can set the [URL Prefix](https://github.com/Raikia/FiercePhish/wiki/Feature:--URL-Prefix) to hide the FiercePhish instance).  If that works but the internal version does not, [contact me](https://github.com/Raikia/FiercePhish/wiki#contact-information) so I can debug it further because I haven't been able to reproduce this issue
+
 # Features
 
 ## URL Prefix
