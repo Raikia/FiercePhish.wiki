@@ -18,7 +18,7 @@ If you look at ```./storage/logs/laravel.log```, you'll probably see "TokenMisma
 
 ### I forgot what my prefix was!
 
-If you forgot what the prefix that you set was, you will have to manually look at the configuration file on the server.  Find the ".env" file (by default at "/var/www/FiercePhish/.env") and look at the "URI_PREFIX" variable.
+If you forgot what the prefix that you set was, you will have to manually look at the configuration file on the server.  Find the ".env" file (by default at "/var/www/fiercephish/.env") and look at the "URI_PREFIX" variable.
 
 For example, if the .env file says: ```URI_PREFIX=this/is/it```, browse to FiercePhish by going to ```http://domain.com/this/is/it/```.
 
@@ -27,7 +27,7 @@ For example, if the .env file says: ```URI_PREFIX=this/is/it```, browse to Fierc
 
 Sometimes this happens if the config files don't re-cache fast enough or if your APP_URL variable is not properly set.  First, try to manually browse to what you set the prefix to.  For example, if you set the prefix to: ```this/is/it```, browse to ```http://domain.com/this/is/it/```.
 
-If that doesn't work, investigate the .env file (by default at "/var/www/FiercePhish/.env").  Look at "URI_PREFIX" variable and use that as the prefix in your web browser.  Lastly, change "URI_PREFIX" to "null" (```URI_PREFIX=null```) to get rid of the prefix and try again (if you update the ".env" file, make sure you then [read this](https://github.com/Raikia/FiercePhish/wiki/Troubleshooting#i-updated-the-env-file-but-my-changes-dont-seem-to-have-worked)).
+If that doesn't work, investigate the .env file (by default at "/var/www/fiercephish/.env").  Look at "URI_PREFIX" variable and use that as the prefix in your web browser.  Lastly, change "URI_PREFIX" to "null" (```URI_PREFIX=null```) to get rid of the prefix and try again (if you update the ".env" file, make sure you then [read this](https://github.com/Raikia/FiercePhish/wiki/Troubleshooting#i-updated-the-env-file-but-my-changes-dont-seem-to-have-worked)).
 
 To prevent this from happening in the future, make sure "APP_URL" (or "Application URL" under "Settings"-->"Configuration") is set properly (either the publicly facing IP address or the domain name).
 
