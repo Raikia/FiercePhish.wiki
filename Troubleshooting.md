@@ -53,3 +53,12 @@ php artisan fp:createuser
 ```
 
 After you create a new account, either modify your old one with a new password or delete it (or ignore it).
+
+### I lost my 2FA code.
+
+You can disable the 2FA authentication of a user with the following command:
+
+```
+php artisan fp:disable2fa
+```
+
