@@ -4,6 +4,7 @@
 
 I foresee FiercePhish being installed and deleted from servers many times so that it really doesn't need updating on an individual level (you'd just reinstall it completely).  Large upgrades may have instructions for updating, but in the meantime the following incremental patch update instructions should be sufficient.
 
+**Changelog can be [found here](https://github.com/Raikia/FiercePhish/wiki/Changelog)**
 ### Incremental patch updates
 
 FiercePhish is under constant development and, as such, as constant updates you can pull down to fix bugs or add new features.  Below are some instructions to do that.  
