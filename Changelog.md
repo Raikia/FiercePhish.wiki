@@ -10,7 +10,7 @@ This page details the changes between FiercePhish versions
  * Feature: New queueing system for importing Target Users, adding Target Users to Lists, and creating Campaigns now allows for better scalability ([Issue #13](https://github.com/Raikia/FiercePhish/issues/13))
  * Feature: General improvements for scalability. FiercePhish has been tested with campaigns up to 40,000 target users ([Issue #13](https://github.com/Raikia/FiercePhish/issues/13))
  * Feature: Added proxy settings for using FiercePhish from behind a proxy or a load balancer ([Issue #14](https://github.com/Raikia/FiercePhish/issues/14))
- * Bug: Added verification of a correct root MySQL password in the automated installer. ([Issue #12](https://github.com/Raikia/FiercePhish/issues/12))
+ * Bug Fix: Added verification of a correct root MySQL password in the automated installer. ([Issue #12](https://github.com/Raikia/FiercePhish/issues/12))
 
 ## v1.0.0 - January 4
  
