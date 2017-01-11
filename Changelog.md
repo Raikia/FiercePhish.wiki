@@ -1,6 +1,6 @@
 ![FiercePhish Wiki](http://i.imgur.com/5WyejWU.png)
 
-This page details the changes between FiercePhish versions
+This page details the changes between FiercePhish versions.  You can find the development changelog [here](https://github.com/Raikia/FiercePhish/wiki/Changelog---Development)
 
 # Main Changelog
 
