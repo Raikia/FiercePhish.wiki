@@ -21,7 +21,7 @@
 * [Activity Logs](https://github.com/Raikia/FirePhish/wiki/Feature:-Activity-Logs)
 * [Fast Replacement](https://github.com/Raikia/FirePhish/wiki/Feature:-Fast-Replacement)
 * [User Management](https://github.com/Raikia/FirePhish/wiki/Feature:-User-Management)
-* [2-FA Authentication](https://github.com/Raikia/FiercePhish/wiki/Feature:-2-FA-Authentication)
+* [2-Factor Authentication](https://github.com/Raikia/FiercePhish/wiki/Feature:-2-Factor-Authentication)
 
 ## [Troubleshooting](https://github.com/Raikia/FirePhish/wiki/Troubleshooting)
 
