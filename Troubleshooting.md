@@ -12,6 +12,27 @@ If you make changes to ".env", make sure you run ```php artisan config:cache``` 
 
 If you look at ```./storage/logs/laravel.log```, you'll probably see "TokenMismatchException".  Apparently there can be an issue if you are accessing the FiercePhish instance via an internal network.  I recommend you try clearing your cookies and try again. If that doesn't work, try opening up the web port to the external Internet and try logging in like that (you can set the [URL Prefix](https://github.com/Raikia/FiercePhish/wiki/Feature:--URL-Prefix) to hide the FiercePhish instance).  If that works but the internal version does not, [contact me](https://github.com/Raikia/FiercePhish/wiki#contact-information) so I can debug it further because I haven't been able to reproduce this issue
 
+### Sometimes some services die or get killed....or other extremely low free memory issues
+
+Lots of cheap VPSes have extremely limited RAM.  While FiercePhish doesn't actively use a lot of memory, running a lot of the services it requires on one server can cause the server to constantly use roughly 500MB of RAM.  Therefore, a VPS with 512MB of RAM is pretty close on the server requirements.  However, you can use a swap file to solve this issue!
+
+**Create and enable a swapfile**
+
+  A copy/pastable version of this is show below:
+
+   ```bash
+   dd if=/dev/zero of=/swapfile bs=100M count=20
+   chmod 600 /swapfile
+   mkswap /swapfile
+   swapon /swapfile
+   ```
+
+This will enable the swapfile and you can see it in usage by running ```free -m```.  However, this will **not** stick after a server reboot.
+
+**To make the swapfile permanent**
+
+ * Add ```/swapfile   none    swap    sw    0   0``` to "/etc/fstab"
+
 # Installer
 
 _Note: The installer can be rerun multiple times with no problems or configuration issues_
