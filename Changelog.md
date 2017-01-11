@@ -2,6 +2,8 @@
 
 This page details the changes between FiercePhish versions
 
+# Main Changelog
+
 ## v1.1.0 - January 11, 2017
  * Feature: 2FA Google Authentication added ([Issue #26](https://github.com/Raikia/FiercePhish/issues/26))
  * Feature: Added [first_name] and [last_name] variables to email templates. ([Issue #25](https://github.com/Raikia/FiercePhish/issues/25))
