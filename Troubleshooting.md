@@ -21,7 +21,7 @@ Lots of cheap VPSes have extremely limited RAM.  While FiercePhish doesn't activ
 A copy/pastable version of this is show below:
 
 ```bash
-dd if=/dev/zero of=/swapfile bs=100M count=20
+fallocate -l 2G /swapfile
 chmod 600 /swapfile
 mkswap /swapfile
 swapon /swapfile
