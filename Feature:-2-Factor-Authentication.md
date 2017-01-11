@@ -1,6 +1,6 @@
 ![FiercePhish Wiki](http://i.imgur.com/5WyejWU.png)
 
-You can further secure your FiercePhish install with Google 2-FA authentication.
+You can further secure your FiercePhish install with Google 2-Factor authentication.
 
 ## To enable 2-FA:
 
