@@ -1,6 +1,7 @@
 # General
 
 * [Home](https://github.com/Raikia/FirePhish/wiki)
+* [Changelog](https://github.com/Raikia/FiercePhish/wiki/Changelog)
 * [Setup Guide](https://github.com/Raikia/FirePhish/wiki/Setup-Guide)
    * [Automated Installation Guide](https://github.com/Raikia/FirePhish/wiki/Automated-Installation-Guide)
    * [Manual Installation Guide](https://github.com/Raikia/FiercePhish/wiki/Manual-Installation-Guide-(FiercePhish))
