@@ -40,7 +40,7 @@ Sometimes you will want to kill a server that has been burned by a phishing camp
 
 FiercePhish allows you to make new user accounts for all the people who are working on the phishing engagement with you.  You will be able to track each of their actions through the [Activity Logs](https://github.com/Raikia/FiercePhish/wiki/Feature:-Activity-Logs). **All users have the same level of permissions. There is no user access control.**
 
-## 2-Factor Authentication - [Link to more information](https://github.com/Raikia/FiercePhish/wiki/Feature:-2-FA-Authentication)
+## 2-Factor Authentication - [Link to more information](https://github.com/Raikia/FiercePhish/wiki/Feature:-2-Factor-Authentication)
 
 You can further secure your FiercePhish install with Google 2-FA authentication.
 
