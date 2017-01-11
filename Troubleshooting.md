@@ -18,14 +18,14 @@ Lots of cheap VPSes have extremely limited RAM.  While FiercePhish doesn't activ
 
 **Create and enable a swapfile**
 
-  A copy/pastable version of this is show below:
+A copy/pastable version of this is show below:
 
-   ```bash
-   dd if=/dev/zero of=/swapfile bs=100M count=20
-   chmod 600 /swapfile
-   mkswap /swapfile
-   swapon /swapfile
-   ```
+```bash
+dd if=/dev/zero of=/swapfile bs=100M count=20
+chmod 600 /swapfile
+mkswap /swapfile
+swapon /swapfile
+```
 
 This will enable the swapfile and you can see it in usage by running ```free -m```.  However, this will **not** stick after a server reboot.
 
