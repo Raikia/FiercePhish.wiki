@@ -12,6 +12,14 @@ If you make changes to ".env", make sure you run ```php artisan config:cache``` 
 
 If you look at ```./storage/logs/laravel.log```, you'll probably see "TokenMismatchException".  Apparently there can be an issue if you are accessing the FiercePhish instance via an internal network.  I recommend you try clearing your cookies and try again. If that doesn't work, try opening up the web port to the external Internet and try logging in like that (you can set the [URL Prefix](https://github.com/Raikia/FiercePhish/wiki/Feature:--URL-Prefix) to hide the FiercePhish instance).  If that works but the internal version does not, [contact me](https://github.com/Raikia/FiercePhish/wiki#contact-information) so I can debug it further because I haven't been able to reproduce this issue
 
+# Installer
+
+_Note: The installer can be rerun multiple times with no problems or configuration issues_
+
+### The installer hangs with "Installing the required packages"
+
+CTRL+C (or CTRL+Z) the install to kill it.  Rerun the installer in [verbose mode](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#troubleshooting) to see all the output. Sometimes MySQL has issues installing and hangs on "Renaming removed key_buffer and myisam-recover options" (solution pending).  If its a different problem, submit a Github issue with the log.
+
 # Features
 
 ## URL Prefix
