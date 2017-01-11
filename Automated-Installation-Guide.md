@@ -2,6 +2,8 @@
 
 This is the preferred method of installing FiercePhish + SMTP + IMAP services.
 
+**The installation script can be run multiple times with no issue. It will reconfigure all settings to be the latest**
+
 ### Supported Operating Systems
 * Ubuntu 14.04
 * Ubuntu 16.04
