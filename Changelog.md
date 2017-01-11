@@ -2,7 +2,7 @@
 
 This page details the changes between FiercePhish versions
 
-## v1.1.0 - January 11
+## v1.1.0 - January 11, 2017
  * Feature: 2FA Google Authentication added ([Issue #26](https://github.com/Raikia/FiercePhish/issues/26))
  * Feature: Added [first_name] and [last_name] variables to email templates. ([Issue #25](https://github.com/Raikia/FiercePhish/issues/25))
  * Feature: Added "APACHE_PORT" to installer which allows you to specify the port for Apache to run on ([Issue #27](https://github.com/Raikia/FiercePhish/issues/27))
@@ -12,6 +12,6 @@ This page details the changes between FiercePhish versions
  * Feature: Added proxy settings for using FiercePhish from behind a proxy or a load balancer ([Issue #14](https://github.com/Raikia/FiercePhish/issues/14))
  * Bug Fix: Added verification of a correct root MySQL password in the automated installer. ([Issue #12](https://github.com/Raikia/FiercePhish/issues/12))
 
-## v1.0.0 - January 4
+## v1.0.0 - January 4, 2017
  
  * Initial release
