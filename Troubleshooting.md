@@ -18,7 +18,7 @@ _Note: The installer can be rerun multiple times with no problems or configurati
 
 ### The installer hangs with "Installing the required packages"
 
-CTRL+C (or CTRL+Z) the install to kill it.  Rerun the installer in [verbose mode](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#troubleshooting) to see all the output. Sometimes MySQL has issues installing and hangs on "Renaming removed key_buffer and myisam-recover options" (solution pending).  If its a different problem, submit a Github issue with the log.
+CTRL+C (or CTRL+Z) the install to kill it.  Rerun the installer in [verbose mode](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#troubleshooting) to see all the output. Sometimes MySQL has issues installing and hangs on "Renaming removed key_buffer and myisam-recover options".  If its a different problem, submit a Github issue with the log.
 
 # Features
 
