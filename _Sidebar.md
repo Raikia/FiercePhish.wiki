@@ -24,5 +24,6 @@
 ## [Troubleshooting](https://github.com/Raikia/FirePhish/wiki/Troubleshooting)
 
 * [General Troubleshooting](https://github.com/Raikia/FirePhish/wiki/Troubleshooting#general)
+* [Installer Troubleshooting](https://github.com/Raikia/FiercePhish/wiki/Troubleshooting#installer)
 * [Feature Troubleshooting](https://github.com/Raikia/FirePhish/wiki/Troubleshooting#features)
 
