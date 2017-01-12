@@ -25,12 +25,12 @@ This manual installation instructions assume you are running Ubuntu 16.04. You w
 
        ```bash
        [program:FiercePhish]
-       command=/usr/bin/php /var/www/FiercePhish/artisan queue:listen --queue=high,medium,low,default
+       command=/usr/bin/php /var/www/FiercePhish/artisan queue:listen --queue=high,medium,low,default --timeout=0
        process_name = %(program_name)s-80%(process_num)02d
        stdout_logfile = /var/log/FiercePhish-80%(process_num)02d.log
        stdout_logfile_maxbytes=100MB
        stdout_logfile_backups=10
-       numprocs=1
+       numprocs=6
        directory=/var/www/FiercePhish
        stopwaitsecs=600
        user=www-data
