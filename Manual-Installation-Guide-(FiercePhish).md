@@ -94,7 +94,12 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
      * DB_USERNAME
      * DB_PASSWORD
 
- 8. Finalize the FiercePhish install:
+ 8. Install cron for the INBOX feature.
+
+    * Run ```crontab -u www-data -l```
+    * Add the cron: ```* * * * * /usr/bin/env php /var/www/fiercephish/artisan schedule:run >> /dev/null 2>&1```
+
+ 9. Finalize the FiercePhish install:
 
     ```bash
     cd /var/www/fiercephish/
