@@ -106,8 +106,14 @@ This manual installation instructions assume you are running Ubuntu 16.04. You w
  5. Configure Dovecot
 
     Edit "/etc/dovecot/conf.d/10-auth.conf":
-        * Set "disable_plaintext_auth" to ```disable_plaintext_auth = no``` (and uncomment it if its commented)
-        * Set "auth_mechanisms" to ```auth_mechanisms = plain login``` (and uncomment it if its commented)
+
+     * Set "disable_plaintext_auth" to ```disable_plaintext_auth = no``` (and uncomment it if its commented)
+
+     * Set "auth_mechanisms" to ```auth_mechanisms = plain login``` (and uncomment it if its commented)
+
+    Edit "/etc/dovecot/conf.d/10-logging.conf":
+
+     * Set "log_path" to ```log_path = /var/log/dovecot.conf``` (and uncomment it if its commented)
 
  6. Restart all services
 
