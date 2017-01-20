@@ -41,6 +41,17 @@ _Note: The installer can be rerun multiple times with no problems or configurati
 
 CTRL+C (or CTRL+Z) the install to kill it.  Rerun the installer in [verbose mode](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#troubleshooting) to see all the output. Sometimes MySQL has issues installing and hangs on "Renaming removed key_buffer and myisam-recover options".  This generally means you used an odd password for MySQL.  If its a different problem, submit a Github issue with the log.
 
+### The installer finishes but when I login, there's no CSS and images
+
+This generally means bower failed to install the front-end dependencies for some reason.  This could mean you [don't have enough RAM](https://github.com/Raikia/FiercePhish/wiki/Troubleshooting#sometimes-some-services-die-or-get-killedor-other-extremely-low-free-memory-issues), but it could also just randomly fail. You can run the install again by running:
+
+  ```
+  cd /var/www/fiercephish
+  bower install --force-root
+  ```
+
+If this still errors for you, you might try running ```bower cache clean``` and maybe even ```rm -r ~/.cache/bower```.
+
 # Features
 
 ## URL Prefix
