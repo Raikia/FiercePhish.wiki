@@ -12,6 +12,8 @@ This is the work-in-progress changelog for the next release
   * Feature: Updated framework to Laravel 5.3 + rewrites to some pages to be more efficient
   * Enhancement: Added "Planned Send At" field to emails to show when future emails are expected to be sent.
   * Enhancement: Refactored "Simple Send" to create a hidden "Target User" for each email sent so all emails can be tracked easily like that.
+  * Enhancement: 2-FA portal now auto-submits when the token code is typed in instead of having to hit Enter
+  * Enhancement: Refactored datatables code to make it more efficient and easier to maintain. It should also operate faster under large workloads.
   * Bug fix: Better timezone functionality has been implemented so if you change the timezone in Settings, all timestamps are shown correctly.
   * Bug fix: Fixed various verbiage
   * Bug fix: Fixed the TargetUser list not working with a URL Prefix set.
