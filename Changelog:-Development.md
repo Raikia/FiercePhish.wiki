@@ -5,9 +5,15 @@ This is the work-in-progress changelog for the next release
 # Dev Changelog
 
 ## v1.2.0 - ???
-
+ **This version breaks backward compatibility and requires PHP >=5.6. This eliminates default Ubuntu 14.04 install**
   * Feature: INBOX feature is now functioning.  Installer has been updated to properly configure the IMAP connection, and the wiki pages have been updated with installation instructions
+  * Feature: SMTP logs are shown for each email sent. You can find these logs on the "details" page of each sent email
+  * Feature: Log viewer and log export can be found under "Settings" --> "Logs".  This will show SMTP, Dovecot, ActivityLogs, Apache logs, etc. All logs are available for export on that page as well.
+  * Feature: Updated framework to Laravel 5.3 + rewrites to some pages to be more efficient
+  * Enhancement: Added "Planned Send At" field to emails to show when future emails are expected to be sent.
+  * Bug fix: Better timezone functionality has been implemented so if you change the timezone in Settings, all timestamps are shown correctly.
   * Bug fix: Fixed various verbiage
   * Bug fix: Fixed the TargetUser list not working with a URL Prefix set.
   * Bug fix: Fixed the settings page from redirecting to the wrong location if you are using a non-standard Apache port
+  * Bug fix: Fixed the bug where if you click "Cancel Campaign" and decide to not cancel by clicking "Cancel", it would still cancel the campaign
   
