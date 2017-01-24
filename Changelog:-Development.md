@@ -11,6 +11,7 @@ This is the work-in-progress changelog for the next release
   * Feature: Log viewer and log export can be found under "Settings" --> "Logs".  This will show SMTP, Dovecot, ActivityLogs, Apache logs, etc. All logs are available for export on that page as well.
   * Feature: Updated framework to Laravel 5.3 + rewrites to some pages to be more efficient
   * Enhancement: Added "Planned Send At" field to emails to show when future emails are expected to be sent.
+  * Enhancement: Refactored "Simple Send" to create a hidden "Target User" for each email sent so all emails can be tracked easily like that.
   * Bug fix: Better timezone functionality has been implemented so if you change the timezone in Settings, all timestamps are shown correctly.
   * Bug fix: Fixed various verbiage
   * Bug fix: Fixed the TargetUser list not working with a URL Prefix set.
