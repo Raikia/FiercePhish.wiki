@@ -12,10 +12,10 @@ As of FiercePhish v1.2.0, Ubuntu 14.04 is not officially supported.  This is pur
 
 ## To install FiercePhish
 
-  * Run:
+  1. Run:
 
    ```bash
    apt-get -y install apache2 php7.0 php7.0-cli mysql-server php7.0-mysql libapache2-mod-php7.0 php7.0-mcrypt php7.0-imap php7.0-gd php7.0-mbstring phpunit npm unzip git curl supervisor
    ```
 
-  * Follow [the manual installation instructions](https://github.com/Raikia/FiercePhish/wiki/Manual-Installation-Guide-(FiercePhish)#manual-installation-method) aside from the first command of step #1
+  2. Follow [the manual installation instructions](https://github.com/Raikia/FiercePhish/wiki/Manual-Installation-Guide-(FiercePhish)#manual-installation-method) aside from the first command of step #1
