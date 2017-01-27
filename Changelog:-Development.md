@@ -14,6 +14,7 @@ This is the work-in-progress changelog for the next release
   * Enhancement: Refactored "Simple Send" to create a hidden "Target User" for each email sent so all emails can be tracked easily like that.
   * Enhancement: 2-FA portal now auto-submits when the token code is typed in instead of having to hit Enter
   * Enhancement: Refactored datatables code to make it more efficient and easier to maintain. It should also operate faster under large workloads.
+  * Enhancement: The installer has been completely refactored to much better at error detection and now prompts for all the information ahead of time so you can fill in the required information and walk away.
   * Bug fix: Better timezone functionality has been implemented so if you change the timezone in Settings, all timestamps are shown correctly.
   * Bug fix: Fixed various verbiage
   * Bug fix: Fixed the TargetUser list not working with a URL Prefix set.
