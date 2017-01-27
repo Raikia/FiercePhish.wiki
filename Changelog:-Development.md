@@ -1,6 +1,6 @@
 ![FiercePhish Wiki](http://i.imgur.com/5WyejWU.png)
 
-This is the work-in-progress changelog for the next release
+This is the work-in-progress changelog for the "dev" branch, which is the next release
 
 # Dev Changelog
 
