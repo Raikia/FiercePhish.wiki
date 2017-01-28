@@ -17,6 +17,7 @@ This is the work-in-progress changelog for the "dev" branch, which is the next r
   * Enhancement: Refactored datatables code to make it more efficient and easier to maintain. It should also operate faster under large workloads.
   * Enhancement: The installer has been completely rewritten to be much better at error detection and now prompts for all the information ahead of time so you can fill in the required information and walk away.
   * Enhancement: Installer has been renamed to "install.sh" instead of "installer.sh"
+  * Enhancement: Added the ability to remove a single person from a list
   * Bug fix: Better timezone functionality has been implemented so if you change the timezone in Settings, all timestamps are shown correctly.
   * Bug fix: Fixed various verbiage
   * Bug fix: Fixed the TargetUser list not working with a URL Prefix set.
