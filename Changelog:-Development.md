@@ -25,4 +25,7 @@ This is the work-in-progress changelog for the "dev" branch, which is the next r
   * Bug fix: Fixed the TargetUser list not working with a URL Prefix set.
   * Bug fix: Fixed the settings page from redirecting to the wrong location if you are using a non-standard Apache port
   * Bug fix: Fixed the bug where if you click "Cancel Campaign" and decide to not cancel by clicking "Cancel", it would still cancel the campaign
+  * Configuration change: Installer now properly handles setups where the user is trying to spoof another domain name instead of buying their own domain
+  * Configuration change: Supervisor configuration was changed to work better with the new versions of laravel. It will also process background jobs much faster since the framework doesn't have to be constantly restarted.
+  * FiercePhish now requires a cron entry to be added. The installer and updater both will perform these actions automatically.
   
