@@ -43,13 +43,19 @@ FiercePhish is under constant development and, as such, as constant updates you 
     php artisan migrate
     ```
  
- 6. Take FiercePhish out of maintenance mode
+ 6. Refresh workers
+
+    ```
+    php artisan queue:restart
+    ```
+
+ 7. Take FiercePhish out of maintenance mode
 
     ```
     php artisan up
     ```
 
- 7. Done!
+ 8. Done!
 
 
 ## Troubleshooting Upgrade
