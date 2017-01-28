@@ -19,6 +19,7 @@ This is the work-in-progress changelog for the "dev" branch, which is the next r
   * Enhancement: Installer has been renamed to "install.sh" instead of "installer.sh"
   * Enhancement: Added the ability to remove a single person from a list
   * Enhancement: Added the ability to resend individual emails and cancel individual emails
+  * Enhancement: Added a color font and color background button to the editors for the email bodies.
   * Bug fix: Better timezone functionality has been implemented so if you change the timezone in Settings, all timestamps are shown correctly.
   * Bug fix: Fixed various verbiage
   * Bug fix: Fixed the TargetUser list not working with a URL Prefix set.
