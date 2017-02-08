@@ -9,7 +9,7 @@ Its easy!  Submit a [Github Issue](https://github.com/Raikia/FiercePhish/issues)
 
 ## Current Road Map:
 
- 1. -Add inbox functionality (for email responses)-
- 2. -Add ActivityLog export-
+ 1. ~~Add inbox functionality (for email responses)~~ Done v1.2.0
+ 2. ~~Add ActivityLog export~~ Done v1.2.0
  3. Add file hoster + notifications when files are touched
  4. Add site spoofer (tiny websites with the intent to harvest credentials or prompt a download)
