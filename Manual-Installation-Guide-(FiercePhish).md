@@ -9,7 +9,7 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
 
 ### Manual Installation Method
 
- This manual installation instructions assume you are running Ubuntu 16.04. You will need to modify the instructions to your own distribution. Some packages may be different, some configuration settings may change, but the general idea should be the same.
+ This manual installation method assumes you are running Ubuntu 16.04. You will need to modify the instructions to your own distribution. Some packages may be different, some configuration settings may change, but the general idea should be the same.
 
  1. Install Apache/PHP/MySQL, Composer, and Bower:
 
@@ -96,7 +96,7 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
 
  8. Install cron for the INBOX feature.
 
-    * Run ```crontab -u www-data -l```
+    * Run ```crontab -u www-data -e```
     * Add the cron: 
 
     ```* * * * * /usr/bin/env php /var/www/fiercephish/artisan schedule:run >> /dev/null 2>&1```
@@ -107,8 +107,8 @@ This isn't required, but it is heavily suggested. Phishing campaigns where you s
     cd /var/www/fiercephish/
     php artisan key:generate
     php artisan migrate
-    php artisan fp:createuser
     php artisan config:cache
+    php artisan fp:createuser
     ```
    
     The last command will prompt you for a username, email, and password of a FiercePhish user account.
