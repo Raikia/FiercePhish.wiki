@@ -6,6 +6,7 @@ This page details the changes between FiercePhish versions.  You can find the de
 
 ## v1.2.0 - February 8, 2017
  **This version breaks backward compatibility and requires PHP >=5.6. This eliminates default Ubuntu 14.04 install**
+ **You cannot update from v1.1.0 to v1.2.0 without a full reinstall unfortunately. This won't happen again!**
   * Feature: INBOX feature is now functioning.  Installer has been updated to properly configure the IMAP connection, and the wiki pages have been updated with installation instructions
   * Feature: SMTP logs are shown for each email sent. You can find these logs on the "details" page of each sent email
   * Feature: Log viewer and log export can be found under "Settings" --> "Logs".  This will show SMTP, Dovecot, ActivityLogs, Apache logs, etc. All logs are available for export on that page as well.
