@@ -74,3 +74,16 @@ If you are still getting more errors, try completely uninstalling and reinstalli
 ## Data Import/Export
 
 You are able to migrate data from one FiercePhish instance to an updated FiercePhish instance via the [Fast Replacement Feature](https://github.com/Raikia/FiercePhish/wiki/Feature:-Fast-Replacement).  However data imports are only allowed on patch version numbers, not minor version changes or major version changes.  For example: 1.0.0 can be imported to 1.0.5, but 1.0.0 cannot be imported to 1.5.0 or 2.0.0.
+
+
+## Uninstall FiercePhish
+
+ 1. Delete "/var/www/fiercephish"
+
+ 2. Delete database "fiercephish"
+
+ 3. Delete Supervisord configuration file: "/etc/supervisor/conf.d/fiercephish.conf"
+
+ 4. Delete Apache configuration file: "/etc/apache2/sites-enabled/fiercephish.conf"
+
+ 5. Restart all services
