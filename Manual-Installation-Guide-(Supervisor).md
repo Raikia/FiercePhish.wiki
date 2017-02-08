@@ -24,16 +24,18 @@ This manual installation instructions assume you are running Ubuntu 16.04. You w
     Create "/etc/supervisor/conf.d/FiercePhish.conf" with the following contents (changing the directory locations if they are different for you):
 
        ```bash
-       [program:FiercePhish]
-       command=/usr/bin/php /var/www/FiercePhish/artisan queue:listen --queue=high,medium,low,default --timeout=0
+       [program:fiercephish]
+       command=/usr/bin/php /var/www/fiercephish/artisan queue:work --queue=operation,email,campaign_email,default --tries 1 --timeout=86100
        process_name = %(program_name)s-80%(process_num)02d
-       stdout_logfile = /var/log/FiercePhish-80%(process_num)02d.log
+       stdout_logfile = /var/log/fiercephish-80%(process_num)02d.log
        stdout_logfile_maxbytes=100MB
        stdout_logfile_backups=10
-       numprocs=6
-       directory=/var/www/FiercePhish
-       stopwaitsecs=600
+       autostart=true
+       autorestart=true
+       numprocs=10
+       directory=/var/www/fiercephish
        user=www-data
+       redirect_stderr=true
        ```
  3. Restart Supervisor
 
@@ -41,7 +43,13 @@ This manual installation instructions assume you are running Ubuntu 16.04. You w
     service supervisor restart
     ```
 
- 4. Done!  You should see it running if you do a ```ps aux | grep php```
+ 4. Reset queue listeners
+
+   ```
+   php artisan queue:restart
+   ```
+
+ 5. Done!  You should see it running if you do a ```ps aux | grep php```
 
 
 
