@@ -4,6 +4,10 @@ Occasionally something breaks that I can't foresee.  That's why you're here!  Fo
 
 ## Log files to include
 
+FiercePhish v1.2.0 and later provides you with a log export feature under "Settings" --> "Logs".  Click "Download Logs" and attach them to your GitHub Issue.
+
+Otherwise, these are the most important logs:
+
 * Laravel.log, by default stored in ```/var/www/fiercephish/storage/logs/laravel.log```
 * Apache log, by default stored in ```/var/log/apache2/error.log```
 * Postfix log, by default stored in ```/var/log/mail.log```
@@ -25,7 +29,7 @@ Once you have verbose enabled, redirect the output to a file (and give me the lo
 
 ## Screenshots and debug mode
 
-Screenshots of the bug are hugely helpful, as are reproduction steps.  You can even set "DEBUG" mode on, both via the web interface ("Settings" --> "Configurations" --> "Application Debugging"), or via the configuration file (by default located in "/var/www/fiercephish/.env") (set "DEBUG=true").
+Screenshots of the bug are hugely helpful, as are reproduction steps.  You can even set "DEBUG" mode on, both via the web interface ("Settings" --> "Configurations" --> "Application Debugging"), or via the configuration file (by default located in "/var/www/fiercephish/.env") (set "DEBUG=true", then run "php artisan config:cache").
 
 
 ## Give as much information as possible!
