@@ -2,12 +2,18 @@
 
 ## Upgrade Instructions
 
-I foresee FiercePhish being installed and deleted from servers many times so that it really doesn't need updating on an individual level (you'd just reinstall it completely).  Large upgrades may have instructions for updating, but in the meantime the following incremental patch update instructions should be sufficient.
+As of FiercePhish v1.2.0, an update script is provided which will guide you through updating your FiercePhish installation.
+
+To upgrade FiercePhish, simply run:
+    ```sudo ./update.sh```
 
 **Changelog can be [found here](https://github.com/Raikia/FiercePhish/wiki/Changelog)**
-### Incremental patch updates
 
-FiercePhish is under constant development and, as such, as constant updates you can pull down to fix bugs or add new features.  Below are some instructions to do that.  
+**FIERCEPHISH v1.2.0 IS INCOMPATIBLE WITH PRIOR VERSIONS**
+
+### Manual incremental patch updates
+
+If you performed the manual installation method, you will have to update FiercePhish manually. FiercePhish is under constant development and, as such, as constant updates you can pull down to fix bugs or add new features.  Below are some instructions to do that.  
 
 **Back up your data before doing this if it is vital data**
 
@@ -57,12 +63,13 @@ FiercePhish is under constant development and, as such, as constant updates you 
 
  8. Done!
 
+**Check for updates to the [Supervisord configuration](https://github.com/Raikia/FiercePhish/wiki/Manual-Installation-Guide-(Supervisor)) and its a good idea to check over the [manual installation method](https://github.com/Raikia/FiercePhish/wiki/Manual-Installation-Guide-(FiercePhish)) for any changes you may have to add**
 
 ## Troubleshooting Upgrade
 
 If you are getting errors after upgrading, run (**warning: this will clear all data in FiercePhish**) ```php artisan migrate:reset``` and then ```php artisan migrate```.  Because all the data is cleared, you will have to run ```php artisan fp:createuser``` again to create a new user.
 
-If you are still getting more errors, try completely uninstalling and reinstalling (generally "uninstalling" means killing the VPS running FiercePhish, but you can also just delete "/var/www/fiercephish").  If you are still stuck, open a [GitHub Issue](https://github.com/Raikia/FiercePhish/issues). 
+If you are still getting more errors, try completely uninstalling and reinstalling (generally "uninstalling" means killing the VPS running FiercePhish, but you can also just delete "/var/www/fiercephish" and delete the database).  If you are still stuck, open a [GitHub Issue](https://github.com/Raikia/FiercePhish/issues). 
 
 ## Data Import/Export
 
