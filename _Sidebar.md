@@ -17,6 +17,7 @@
 * [URL Prefix](https://github.com/Raikia/FirePhish/wiki/Feature:--URL-Prefix)
 * [Phishing Campaigns](https://github.com/Raikia/FirePhish/wiki/Feature:-Phishing-Campaigns)
 * [Email Simple Sending](https://github.com/Raikia/FirePhish/wiki/Feature:-Email-Simple-Sending)
+* [Catch-all Inbox](https://github.com/Raikia/FiercePhish/wiki/Feature:-Inbox)
 * [Email Configuration Check](https://github.com/Raikia/FirePhish/wiki/Feature:-Email-Configuration-Check)
 * [Activity Logs](https://github.com/Raikia/FirePhish/wiki/Feature:-Activity-Logs)
 * [Fast Replacement](https://github.com/Raikia/FirePhish/wiki/Feature:-Fast-Replacement)
