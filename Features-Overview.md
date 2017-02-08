@@ -21,6 +21,10 @@ FiercePhish allows you to create large phishing campaigns that send emails over 
 Sometimes all you want to do is send one simple phishing email without the hassle of creating everything needed for a campaign.  FiercePhish allows you to do this too!
 
 
+## Catch-all Inbox - [Link to more information](https://github.com/Raikia/FiercePhish/wiki/Feature:-Inbox)
+
+FiercePhish allows you to receive emails to the domain you have setup for FiercePhish to use. This is incredibly useful if a phishing target replies to an email or you get a "vacation" message.
+
 
 ## Email Configuration Check - [Link to more information](https://github.com/Raikia/FiercePhish/wiki/Feature:-Email-Configuration-Check)
 
