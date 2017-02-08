@@ -21,7 +21,7 @@ This is the work-in-progress changelog for the "dev" branch, which is the next r
   * Enhancement: Added the ability to resend individual emails and cancel individual emails
   * Enhancement: Added a color font and color background button to the editors for the email bodies.
   * Enhancement: Completely removed "ProcessingJob" in favor of a baked in solution that actually shows the correct jobs in the queue.
-  * Enhancement: Separated out the processing queues into more specific branches. *This requires a supervisord config change*
+  * Enhancement: Separated out the processing queues into more specific branches. **This requires a supervisord config change**
   * Bug fix: Better timezone functionality has been implemented so if you change the timezone in Settings, all timestamps are shown correctly.
   * Bug fix: Fixed various verbiage
   * Bug fix: Fixed the TargetUser list not working with a URL Prefix set.
