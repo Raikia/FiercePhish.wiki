@@ -6,4 +6,4 @@ This is the work-in-progress changelog for the "dev" branch, which is the next r
 
 ## v1.3.0 - ???
 
-  
+  * Bug fix: Various verbiage
