@@ -14,17 +14,17 @@ Otherwise, these are the most important logs:
 
 ## Installation log
 
-If you are having problems with the automated installer, you can either set "VERBOSE=true" for [method #1](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#installation-method-1-remote-curl-download) or run ```./installer.sh -v``` for [method #2](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#installation-method-2-local-installation-run).
+If you are having problems with the automated install, you can either set "VERBOSE=true" for [method #1](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#installation-method-1-remote-curl-download) or run ```./install.sh -v``` for [method #2](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#installation-method-2-local-installation-run).
 
 Once you have verbose enabled, redirect the output to a file (and give me the log file):
 
  * For [method #1](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#installation-method-1-remote-curl-download):
 
-     ```curl https://github.com/Raikia/FiercePhish/blob/master/installer.sh | bash | tee log_file.txt ```
+     ```curl https://github.com/Raikia/FiercePhish/blob/master/install.sh | bash | tee log_file.txt ```
 
  * For [method #2](https://github.com/Raikia/FiercePhish/wiki/Automated-Installation-Guide#installation-method-2-local-installation-run):
 
-     ```./installer.sh -v | tee log_file.txt```
+     ```./install.sh -v | tee log_file.txt```
 
 
 ## Screenshots and debug mode
