@@ -6,4 +6,7 @@ This is the work-in-progress changelog for the "dev" branch, which is the next r
 
 ## v1.3.0 - ???
 
+  * Feature: File hosting with view tracking
+  * Enhancement: Added validation on most fields in the configuration page to ensure its accuracy
+  * Enhancement: Added db connection verification before saving in the configuration page
   * Bug fix: Various verbiage
