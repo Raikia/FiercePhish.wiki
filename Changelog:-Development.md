@@ -9,5 +9,6 @@ This is the work-in-progress changelog for the "dev" branch, which is the next r
   * Feature: File hosting with view tracking
   * Enhancement: Added validation on most fields in the configuration page to ensure its accuracy
   * Enhancement: Added db connection verification before saving in the configuration page
+  * Enhancement: Added more detail about the associated campaign on the email logs
   * Bug fix: Various verbiage
   * Bug fix: Fixed bug that prevented a targetuser from being removed from a targetlist
