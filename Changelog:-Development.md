@@ -14,3 +14,4 @@ This is the work-in-progress changelog for the "dev" branch, which is the next r
   * Bug fix: Fixed bug that prevented a targetuser from being removed from a targetlist
   * Bug fix: Fixed bug in inbox that would not display the sender email if the sender name doesnt exist
   * Bug fix: Changed dates on the inbox page to be formatted and in the correct timezone
+  * Bug fix: Campaign descriptions are no longer required
