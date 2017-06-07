@@ -4,7 +4,7 @@ This article will give you an overview of the requirements to install FiercePhis
 
 ## System Requirements
 * Linux
-* PHP >= 5.6.4
+* PHP >= 7.0
 * OpenSSL PHP Extension
 * PDO PHP Extension
 * Mbstring PHP Extension
