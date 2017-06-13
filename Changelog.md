@@ -4,6 +4,15 @@ This page details the changes between FiercePhish versions.  You can find the de
 
 # Main Changelog
 
+## v1.2.2 - June 13, 2017
+
+- Updated the text editor for email templates and simple send to allow you to use full HTML and styling (#45)
+- Increased the speed of the email template creation page
+- Fixed a javascript bug that was preventing the background javascript jobs from running due to an updated dependency
+- Fixed a bug with Target User "notes" showing "null" as a string instead of Empty
+- Fixed a bug where you couldn't omit the last name of a target user
+- Fixed a bug where you could add a hidden target user to a list (#43)
+
 ## v1.2.1 - April 13, 2017
 
 - Fixed two critical bugs regarding email sending and changing settings
