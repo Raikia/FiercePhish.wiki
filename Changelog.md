@@ -4,6 +4,12 @@ This page details the changes between FiercePhish versions.  You can find the de
 
 # Main Changelog
 
+## v1.2.1 - April 13, 2017
+
+- Fixed two critical bugs regarding email sending and changing settings
+- Increased logging so if an email fails to send, it will actually keep logs of the reason
+- Fixed an issue where an email says it was successfully sent when it really wasn't.
+
 ## v1.2.0 - February 8, 2017
  **This version breaks backward compatibility and requires PHP >=5.6. This eliminates default Ubuntu 14.04 install.**
 
