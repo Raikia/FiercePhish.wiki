@@ -7,7 +7,7 @@ This page details the changes between FiercePhish versions.  You can find the de
 ## v1.2.3 - October 13, 2017
 
 - Fixed significant bug that would cause adding 'all targets' to a list only to add halfish of the targets if the target list was significantly larger than 1000 targets
-- Fixed #52
+- Fixed [#52](https://github.com/Raikia/FiercePhish/issues/52)
 
 ## v1.2.2 - June 13, 2017
 
