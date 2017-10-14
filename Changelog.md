@@ -4,6 +4,11 @@ This page details the changes between FiercePhish versions.  You can find the de
 
 # Main Changelog
 
+## v1.2.3 - October 13, 2017
+
+- Fixed significant bug that would cause adding 'all targets' to a list only to add halfish of the targets if the target list was significantly larger than 1000 targets
+- Fixed #52
+
 ## v1.2.2 - June 13, 2017
 
 - Updated the text editor for email templates and simple send to allow you to use full HTML and styling (#45)
