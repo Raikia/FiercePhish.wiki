@@ -20,6 +20,7 @@ This is the recommended installation method. However, the installer only support
 **Supported OSes**
 * Ubuntu 16.04
 * Ubuntu 16.10
+* Ubuntu 18.04
 
 The automated installer can also install and configure Postfix (SMTP) and Dovecot (IMAP).
 
